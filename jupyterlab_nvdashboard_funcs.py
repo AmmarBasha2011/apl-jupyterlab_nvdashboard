@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة jupyterlab_nvdashboard لـ APL.
 
-مكتبة jupyterlab_nvdashboard للغة APL.
+مكتبة jupyterlab_nvdashboard — مكتبة jupyterlab_nvdashboard للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية jupyterlab_nvdashboard، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -26,12 +26,6 @@ JUPYTERLAB_NVDASHBOARD_FUNCS = {
     "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.send_data",
     "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_أغلق": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_close",
     "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_ميساج": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_message",
-    "جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_باكاج_افيلابيليتي": "jupyterlab_nvdashboard.accelerator_checker.check_package_availability",
-    "جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كل_اكسيليراتورس": "jupyterlab_nvdashboard.accelerator_checker.check_all_accelerators",
-    "جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كودف_افيلابيليتي": "jupyterlab_nvdashboard.accelerator_checker.check_cudf_availability",
-    "جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كومل_افيلابيليتي": "jupyterlab_nvdashboard.accelerator_checker.check_cuml_availability",
-    "جوبيتيرلاب_نفداشبورد_هاندليرس_اكسيليراتور_ستاتوس_هاندلير": "jupyterlab_nvdashboard.handlers.AcceleratorStatusHandler",
-    "جوبيتيرلاب_نفداشبورد_هاندليرس_اكسيليراتور_ستاتوس_هاندلير_جلب": "jupyterlab_nvdashboard.handlers.AcceleratorStatusHandler.get",
     "جوبيتيرلاب_نفداشبورد_هاندليرس_سيتوب_هاندليرس": "jupyterlab_nvdashboard.handlers.setup_handlers",
 }
 
@@ -39,12 +33,12 @@ JUPYTERLAB_NVDASHBOARD_CONSTS = {
     "جوبيتيرلاب_نفداشبورد_هاندليرس_URL_PATH": "jupyterlab_nvdashboard.handlers.URL_PATH",
 }
 
-IMPORT_MODULES = ['jupyterlab_nvdashboard', 'jupyterlab_nvdashboard.accelerator_checker', 'jupyterlab_nvdashboard.apps.cpu', 'jupyterlab_nvdashboard.apps.gpu', 'jupyterlab_nvdashboard.apps.utils', 'jupyterlab_nvdashboard.handlers']
+IMPORT_MODULES = ['jupyterlab_nvdashboard', 'jupyterlab_nvdashboard.apps.cpu', 'jupyterlab_nvdashboard.apps.gpu', 'jupyterlab_nvdashboard.apps.utils', 'jupyterlab_nvdashboard.handlers']
 IMPORT_CHECK = r"(?<![\w.])(?:jupyterlab_nvdashboard)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 JUPYTERLAB_NVDASHBOARD_HELP = [
-    "# jupyterlab_nvdashboard - مكتبة jupyterlab_nvdashboard للغة APL",
+    "# jupyterlab_nvdashboard - مكتبة jupyterlab_nvdashboard — مكتبة jupyterlab_nvdashboard للغة APL للغة APL",
 ]
 
 _JUPYTERLAB_NVDASHBOARD_TOKEN = re.compile(
