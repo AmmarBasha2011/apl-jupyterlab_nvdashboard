@@ -24,7 +24,7 @@ pip install jupyterlab_nvdashboard
 
 ## الكلمات اللي بتضيفها
 
-**25 عنصراً عربياً** (الدوال: 24، الثوابت: 1).
+**19 عنصراً عربياً** (الدوال: 18، الثوابت: 1).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -45,11 +45,5 @@ pip install jupyterlab_nvdashboard
 | `جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_سيند_بيانات` | `jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.send_data` | دالة |
 | `جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_أغلق` | `jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_close` | دالة |
 | `جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_ميساج` | `jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_message` | دالة |
-| `جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_باكاج_افيلابيليتي` | `jupyterlab_nvdashboard.accelerator_checker.check_package_availability` | دالة |
-| `جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كل_اكسيليراتورس` | `jupyterlab_nvdashboard.accelerator_checker.check_all_accelerators` | دالة |
-| `جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كودف_افيلابيليتي` | `jupyterlab_nvdashboard.accelerator_checker.check_cudf_availability` | دالة |
-| `جوبيتيرلاب_نفداشبورد_اكسيليراتور_تشيكير_تشيك_كومل_افيلابيليتي` | `jupyterlab_nvdashboard.accelerator_checker.check_cuml_availability` | دالة |
-| `جوبيتيرلاب_نفداشبورد_هاندليرس_اكسيليراتور_ستاتوس_هاندلير` | `jupyterlab_nvdashboard.handlers.AcceleratorStatusHandler` | دالة |
-| `جوبيتيرلاب_نفداشبورد_هاندليرس_اكسيليراتور_ستاتوس_هاندلير_جلب` | `jupyterlab_nvdashboard.handlers.AcceleratorStatusHandler.get` | دالة |
 | `جوبيتيرلاب_نفداشبورد_هاندليرس_سيتوب_هاندليرس` | `jupyterlab_nvdashboard.handlers.setup_handlers` | دالة |
 | `جوبيتيرلاب_نفداشبورد_هاندليرس_URL_PATH` | `jupyterlab_nvdashboard.handlers.URL_PATH` | ثابت |
