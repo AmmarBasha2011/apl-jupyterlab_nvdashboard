@@ -1,0 +1,62 @@
+{
+ "lib": "jupyterlab_nvdashboard",
+ "top": "jupyterlab_nvdashboard",
+ "roots": [
+  "jupyterlab_nvdashboard"
+ ],
+ "title": "مكتبة jupyterlab_nvdashboard — مكتبة jupyterlab_nvdashboard للغة APL للغة APL",
+ "funcs": 18,
+ "consts": 1,
+ "mods": [
+  "jupyterlab_nvdashboard",
+  "jupyterlab_nvdashboard.apps.cpu",
+  "jupyterlab_nvdashboard.apps.gpu",
+  "jupyterlab_nvdashboard.apps.utils",
+  "jupyterlab_nvdashboard.handlers"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 19,
+ "names_added": 0,
+ "names_published_name_taken": [],
+ "func_items": {
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_ريساورك_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.gpu.GPUResourceWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_ريساورك_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.gpu.GPUResourceWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_وتيليزاتيون_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.gpu.GPUUtilizationWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_وتيليزاتيون_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.gpu.GPUUtilizationWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_وساج_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.gpu.GPUUsageWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_GPU_وساج_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.gpu.GPUUsageWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_NV_لينك_ثراوغبوت_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.gpu.NVLinkThroughputWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_NV_لينك_ثراوغبوت_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.gpu.NVLinkThroughputWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_PCI_إحصاءات_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.gpu.PCIStatsWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_جبو_PCI_إحصاءات_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.gpu.PCIStatsWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_كبو_CPU_ريساورك_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.cpu.CPUResourceWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_كبو_CPU_ريساورك_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.cpu.CPUResourceWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler",
+  "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_افتح": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.open",
+  "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_سيند_بيانات": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.send_data",
+  "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_أغلق": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_close",
+  "جوبيتيرلاب_نفداشبورد_ابس_وتيلس_كوستوم_ويب_سوكيت_هاندلير_عند_ميساج": "jupyterlab_nvdashboard.apps.utils.CustomWebSocketHandler.on_message",
+  "جوبيتيرلاب_نفداشبورد_هاندليرس_سيتوب_هاندليرس": "jupyterlab_nvdashboard.handlers.setup_handlers"
+ },
+ "const_items": {
+  "جوبيتيرلاب_نفداشبورد_هاندليرس_URL_PATH": "jupyterlab_nvdashboard.handlers.URL_PATH"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "jupyterlab_nvdashboard": {
+    "distributions": null,
+    "paths": 19
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "jupyterlab_nvdashboard": {
+   "added": 0,
+   "removed": 6
+  }
+ },
+ "words_before": 25,
+ "words_after": 19
+}
