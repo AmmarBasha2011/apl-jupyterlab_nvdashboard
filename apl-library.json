@@ -1,20 +1,20 @@
 {
-  "name": "jupyterlab_nvdashboard",
-  "package": "jupyterlab_nvdashboard",
-  "version": "1.0.0",
-  "title": "مكتبة jupyterlab_nvdashboard — مكتبة jupyterlab_nvdashboard للغة APL للغة APL",
-  "description": "مكتبة jupyterlab_nvdashboard للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_nvdashboard.",
-  "entry": "jupyterlab_nvdashboard_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyterlab_nvdashboard"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyterlab_nvdashboard"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyterlab_nvdashboard"
+ "name": "jupyterlab_nvdashboard",
+ "package": "jupyterlab_nvdashboard",
+ "version": "1.0.0",
+ "title": "مكتبة jupyterlab_nvdashboard للغة APL",
+ "description": "مكتبة jupyterlab_nvdashboard للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_nvdashboard.",
+ "entry": "jupyterlab_nvdashboard_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyterlab_nvdashboard"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyterlab_nvdashboard"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyterlab_nvdashboard"
 }
