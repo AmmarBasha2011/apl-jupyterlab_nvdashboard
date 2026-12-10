@@ -3,7 +3,7 @@
  "package": "jupyterlab_nvdashboard",
  "version": "1.0.0",
  "title": "مكتبة jupyterlab_nvdashboard للغة APL",
- "description": "مكتبة jupyterlab_nvdashboard للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_nvdashboard.",
+ "description": "لوحات استخدام كروت الرسوميات في JupyterLab بأسماء عربية: بثّ بيانات الاستخدام.",
  "entry": "jupyterlab_nvdashboard_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
